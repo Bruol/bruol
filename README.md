@@ -1,5 +1,8 @@
 
-## 💻 Recent Development Activity (November 2 - November 8 2026)
+## 💻 Recent Development Activity (November 9 - November 15 2026)
+
+### 🌐 [bruol.github.io](https://github.com/Bruol/bruol.github.io)
+* An Astro personal site that publishes a portfolio, project write-ups, link hub, and CV through Cloudflare Workers.
 
 ### 📄 [CV](https://github.com/Bruol/CV)
 * A React CV builder that renders tailored single-page A4 résumé variants in a shared template and exports print-ready PDFs with Playwright.
@@ -12,9 +15,6 @@
 
 ### 🧑‍💻 [co_werk5](https://github.com/Bruol/cowerk-website)
 * A bilingual coworking-space site that introduces the rooms and community while handling trial-week and contact requests on Cloudflare Workers.
-
-### 🌐 [bruol.github.io](https://github.com/Bruol/bruol.github.io)
-* An Astro personal site that publishes a portfolio, project archive, link hub, and CV through Cloudflare Workers.
 
 ### 🔊 [phoneMessage](https://github.com/Bruol/phoneMessage)
 * An ESP32 voice-message device that maps keypad input to stored audio notes on a microSD card.
