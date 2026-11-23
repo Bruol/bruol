@@ -1,11 +1,11 @@
 
-## 💻 Recent Development Activity (November 9 - November 15 2026)
+## 💻 Recent Development Activity (November 16 - November 22 2026)
 
 ### 🌐 [bruol.github.io](https://github.com/Bruol/bruol.github.io)
-* An Astro personal site that publishes a portfolio, project write-ups, link hub, and CV through Cloudflare Workers.
+* An Astro personal site on Cloudflare Workers with a portfolio, split-layout project pages with live demos, hobby stats, a link hub, and CV.
 
 ### 📄 [CV](https://github.com/Bruol/CV)
-* A React CV builder that renders tailored single-page A4 résumé variants in a shared template and exports print-ready PDFs with Playwright.
+* A React CV builder that renders tailored single-page A4 résumé variants and matching application emails in a shared template, exporting print-ready PDFs with Playwright.
 
 ### 🎻 [Dorothea Urbantat](https://github.com/Bruol/doro-website)
 * A multilingual Astro site for a master violin maker that showcases handmade instruments, repairs, building courses, and rentals with a rate-limited contact form.
