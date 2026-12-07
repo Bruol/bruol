@@ -2,7 +2,7 @@
 ## 💻 Recent Development Activity (November 30 - December 6 2026)
 
 ### 🔩 [Sourcery](https://github.com/wehavemythosaccess/project)
-* Hardware shipped like software: reads a KiCad schematic, lets an agent pick every part, sources the BOM live on a 3D board model, and exposes quoting and ordering to coding agents over MCP.
+* Our Arctic Express Hackathon project, hardware shipped like software: reads a KiCad schematic, lets an agent pick every part, sources the BOM live on a 3D board model, and exposes quoting and ordering to coding agents over MCP.
 
 ### 🔗 [bruol/short](https://github.com/Bruol/url-shortener-cf)
 * A rate-limited Cloudflare Workers URL shortener that stores links and overwritable custom aliases in KV and redirects to their destinations.
