@@ -1,5 +1,11 @@
 
-## 💻 Recent Development Activity (November 23 - November 29 2026)
+## 💻 Recent Development Activity (November 30 - December 6 2026)
+
+### 🔩 [Sourcery](https://github.com/wehavemythosaccess/project)
+* Hardware shipped like software: reads a KiCad schematic, lets an agent pick every part, sources the BOM live on a 3D board model, and exposes quoting and ordering to coding agents over MCP.
+
+### 🔗 [bruol/short](https://github.com/Bruol/url-shortener-cf)
+* A rate-limited Cloudflare Workers URL shortener that stores links and overwritable custom aliases in KV and redirects to their destinations.
 
 ### 🌐 [bruol.github.io](https://github.com/Bruol/bruol.github.io)
 * An Astro personal site on Cloudflare Workers with a portfolio, split-layout project pages with live demos and embedded videos, course project write-ups, hobby stats, a link hub, and CV.
@@ -36,9 +42,6 @@
 
 ### 🍓 [raspi_hello_world](https://github.com/Bruol/raspi_hello_world)
 * A bare-metal Raspberry Pi 4 starter that boots in QEMU and prints `Hello World!` over UART from raw AArch64 assembly.
-
-### 🔗 [bruol/short](https://github.com/Bruol/url-shortener-cf)
-* A Cloudflare Workers URL shortener that stores links in KV and reverse-proxies destinations while keeping short URLs in the browser.
 
 ### 🏢 [Flateroo](https://flateroo.com)
 * A flat-sharing platform for browsing shared flats, comparing compatibility, and helping people find better long-term housing matches.
